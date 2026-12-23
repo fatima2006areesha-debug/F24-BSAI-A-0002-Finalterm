@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+  <div class="card-body">
+    <h1 class="h3">{{ ticket.title }}</h1>
+    <p>{{ ticket.description|linebreaksbr }}</p>
+    <dl class="row">
+      <dt class="col-sm-3">Priority</dt><dd class="col-sm-9">{{ ticket.priority }}</dd>
+      <dt class="col-sm-3">Category</dt><dd class="col-sm-9">{{ ticket.category.name }}</dd>
+      <dt class="col-sm-3">Reporter</dt><dd class="col-sm-9">{{ ticket.reporter.username }}</dd>
+      <dt class="col-sm-3">Created</dt><dd class="col-sm-9">{{ ticket.created_at|date:"d M Y" }}</dd>
+    </dl>
+    <a class="btn btn-outline-secondary" href="{% url 'ticket_list' %}">Back to list</a>
+  </div>
+</div>
+{% endblock %}

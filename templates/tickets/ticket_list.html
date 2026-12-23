@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="h3 mb-3">All tickets</h1>
+<div class="list-group">
+  {% for ticket in ticket_list %}
+    <div class="list-group-item">
+      <a class="h5" href="{% url 'ticket_detail' ticket.pk %}">{{ ticket.title }}</a>
+      <div class="small text-secondary">
+        Priority: {{ ticket.priority }} |
+        Category: {{ ticket.category.name }} |
+        Reporter: {{ ticket.reporter.username }} |
+        Created: {{ ticket.created_at|date:"d M Y" }}
+      </div>
+    </div>
+  {% empty %}
+    <p>No tickets yet.</p>
+  {% endfor %}
+</div>
+{% endblock %}
