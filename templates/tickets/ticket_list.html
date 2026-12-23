@@ -1,16 +1,33 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block content %}
-<h1 class="h3 mb-3">All tickets</h1>
-<div class="list-group">
+<div class="hero d-flex align-items-center justify-content-between p-4 p-md-5 mb-4">
+  <div>
+    <h1 class="fw-bold">Something broken on campus?</h1>
+    <p class="lead">Report it here so the IT office can see it.</p>
+    <a class="btn btn-warning fw-semibold" href="{% url 'ticket_create' %}">Report a problem</a>
+  </div>
+  <img class="d-none d-md-block" src="{% static 'images/support.svg' %}" alt="IT support">
+</div>
+
+<h2 class="h4 mb-3">All tickets</h2>
+<div class="row g-3">
   {% for ticket in ticket_list %}
-    <div class="list-group-item">
-      <a class="h5" href="{% url 'ticket_detail' ticket.pk %}">{{ ticket.title }}</a>
-      <div class="small text-secondary">
-        Priority: {{ ticket.priority }} |
-        Category: {{ ticket.category.name }} |
-        Reporter: {{ ticket.reporter.username }} |
-        Created: {{ ticket.created_at|date:"d M Y" }}
+    <div class="col-md-6 col-lg-4">
+      <div class="card ticket-card h-100">
+        <div class="card-body">
+          <div class="d-flex justify-content-between align-items-start mb-3">
+            {% include "tickets/category_icon.html" %}
+            <span class="badge badge-{{ ticket.priority }}">{{ ticket.priority }}</span>
+          </div>
+          <a class="h5 text-decoration-none" href="{% url 'ticket_detail' ticket.pk %}">{{ ticket.title }}</a>
+          <div class="small text-secondary mt-2">
+            <div>Category: {{ ticket.category.name }}</div>
+            <div>Reporter: {{ ticket.reporter.username }}</div>
+            <div>Created: {{ ticket.created_at|date:"d M Y" }}</div>
+          </div>
+        </div>
       </div>
     </div>
   {% empty %}

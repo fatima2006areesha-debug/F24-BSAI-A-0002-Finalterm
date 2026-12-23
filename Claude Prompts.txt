@@ -1,0 +1,35 @@
+### 1. Project Understanding and Initial Development
+
+I have attached my Web Programming final lab paper. First, carefully review the paper and explain the scenario, objectives, and requirements of the project. Identify all the tasks that need to be completed. Instead of completing everything at once, guide me through the development process step by step. Start with the first task, explain what needs to be done, and provide the necessary code and instructions. Wait for my confirmation before moving to the next step. Continue this process until all requirements have been fulfilled. Once the project is complete, provide the final project as a ZIP file, explain its functionality, and guide me on how to run it on my computer from the beginning.
+
+### 2. VS Code Setup and GitHub Upload
+
+I want to run and manage my project using Visual Studio Code and push it to GitHub with the help of Cline. Please guide me through the process step by step, starting from opening the project folder in VS Code. Explain how to configure the environment, run the project, identify and fix errors, and prepare it for GitHub. Give me one step at a time and wait for my confirmation before proceeding to the next step.
+
+### 3. Improving the User Interface
+
+I have successfully run my application, but I am not satisfied with its current interface and design. I have attached a screenshot of the running application. Please review its appearance and suggest improvements. Guide me through updating the interface step by step, making it more attractive, modern, and user-friendly. If appropriate, add relevant images, better colors, improved layouts, and styling. Explain which files need to be modified and provide the required code gradually.
+
+### 4. User Registration and Login
+
+I want to understand the authentication system of my application. Does the application only allow existing users to log in, or can new users also register themselves? Please explain how the registration and login functionality works and guide me through checking or implementing the registration feature if required.
+
+### 5. Admin Login and Dashboard
+
+I logged into the application using the administrator account. After logging in, the attached screenshot shows the page or interface that appeared. Please examine the screenshot and explain what I am seeing, what the available options mean, and how the administrator can use this interface to manage the application.
+
+### 6. Creating and Managing Groups
+
+I have opened the Django admin panel and noticed an option called **Groups**. Please explain the purpose of Groups in Django and guide me through creating a new group step by step. Also, explain how permissions can be assigned to a group and how users can be added to it.
+
+### 7. Understanding the Staff Role
+
+Please explain the role of a Staff user in our project. What activities can staff members perform? What permissions do they have, and how are their responsibilities different from those of an administrator? Explain using examples from our application.
+
+### 8. Understanding All User Roles
+
+Please explain all the different types of users in our application and describe what each type can do. Include their main responsibilities, available features, permissions, and limitations. Clearly explain the differences between an Administrator, Staff member, and regular user according to our project's implementation.
+
+### 9. Final Project Summary
+
+Based on the work completed throughout the project, provide a concise summary in Roman Urdu. Explain the purpose of the application, its main features, different user roles, and the overall functionality in simple language. Keep the explanation clear, natural, and easy to understand.

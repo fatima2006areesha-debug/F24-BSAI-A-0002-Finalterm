@@ -1,0 +1,4 @@
+{% load static %}
+{% with name=ticket.category.name|lower %}
+  <img class="icon flex-shrink-0" alt="" src="{% if name == 'network' %}{% static 'images/network.svg' %}{% elif name == 'hardware' %}{% static 'images/hardware.svg' %}{% elif name == 'software' %}{% static 'images/software.svg' %}{% else %}{% static 'images/other.svg' %}{% endif %}">
+{% endwith %}

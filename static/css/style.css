@@ -1,0 +1,11 @@
+body { background: #eef2ff; }
+.navbar, .hero { background: linear-gradient(120deg, #1e3a8a, #4f46e5); }
+.hero { border-radius: 1.25rem; color: #fff; }
+.hero img { max-height: 180px; }
+.card { border: 0; border-radius: 1rem; box-shadow: 0 6px 20px rgba(30, 58, 138, .1); }
+.ticket-card { transition: transform .2s; }
+.ticket-card:hover { transform: translateY(-4px); }
+.icon { width: 56px; height: 56px; }
+.badge-High { background: #dc2626; }
+.badge-Medium { background: #b45309; }
+.badge-Low { background: #15803d; }
